@@ -46,23 +46,23 @@ export default function Home() {
       <HeroSlider />
 
       {/* ============ 2. MANIFESTE ============ */}
-      <section className="py-20 bg-white">
+      <section className="py-10 bg-white">
         <div className="container mx-auto px-4 text-center max-w-4xl">
           <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}>
-            <h2 className="text-3xl md:text-5xl font-bold text-gray-900 mb-6">{t('manifesto.title')}</h2>
+            <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-6">{t('manifesto.title')}</h2>
             <p className="text-xl text-gray-600 leading-relaxed">{t('manifesto.text')}</p>
           </motion.div>
         </div>
       </section>
 
-      <section id="manifeste" class="py-10 bg-white mt-10">
-      <div class="container mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="grid grid-cols-1 lg:grid-cols-2 gap-2 items-center">
+      <section id="manifeste" className="py-10 bg-white mt-4">
+      <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-2 items-center">
           {/* <!-- Visuel --> */}
-          <div class="relative hover:shadow-xl transition-all duration-300 hover:-translate-y-2">
-            <div class="absolute -top-4 -left-4 w-24 h-24 bg-bana-accent/20 rounded-full blur-2xl"></div>
-            <div class="absolute -bottom-4 -right-4 w-32 h-32 bg-bana-600/20 rounded-full blur-2xl"></div>
-            <img src="/images/image.jpg" alt="Équipe d'ingénieurs africains" class="relative rounded-2xl shadow-2xl w-full object-cover h-[250px] lg:h-[300px]" />
+          <div className="relative hover:shadow-xl transition-all duration-300 hover:-translate-y-2">
+            <div className="absolute -top-4 -left-4 w-24 h-24 bg-bana-accent/20 rounded-full blur-2xl"></div>
+            <div className="absolute -bottom-4 -right-4 w-32 h-32 bg-bana-600/20 rounded-full blur-2xl"></div>
+            <img src="/images/image.jpg" alt="Équipe d'ingénieurs africains" className="relative rounded-2xl shadow-2xl w-full object-cover h-[250px] lg:h-[300px]" />
             {/* <div class="absolute -bottom-6 -right-6 bg-white p-6 rounded-xl shadow-xl border border-gray-100 hidden md:block">
               <p class="text-3xl font-extrabold text-bana-600">100%</p>
               <p class="text-sm text-gray-600 font-medium">Made in Africa</p>
@@ -71,11 +71,11 @@ export default function Home() {
 
           {/* <!-- Texte --> */}
           <div className="border text-center border-gray-300 h-full rounded-2xl px-4 hover:shadow-xl transition-all duration-300 hover:-translate-y-2">
-            <div class="inline-flex items-center gap-2 text-bana-600 font-bold uppercase tracking-wider text-sm mb-2 text-indigo-600">
-              <span class="w-8 h-[2px] bg-bana-600 font-mono italic"></span>
+            <div className="inline-flex items-center gap-2 text-bana-600 font-bold uppercase tracking-wider text-sm mb-2 text-indigo-600">
+              <span className="w-8 h-[2px] bg-bana-600 font-mono italic"></span>
               Avec BANATECH
             </div>
-            <h2 class="text-xl md:text-1xl lg:text-2xl font-extrabold text-bana-900 mb-4 leading-tight font-mono italic text-purple-500 underline">
+            <h2 className="text-xl md:text-1xl lg:text-2xl font-extrabold text-bana-900 mb-4 leading-tight font-mono italic text-purple-500 underline">
               CONSTRUSONS AUSSI LE NOTRE
             </h2>
             {/* <div class="space-y-4 text-gray-600 text-lg leading-relaxed">
@@ -90,18 +90,18 @@ export default function Home() {
               </p>
             </div> */}
             
-            <ul class="mt-2 space-y-4">
-              <li class="flex items-start gap-3">
-                <svg class="w-6 h-6 text-bana-accent mt-0.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
-                <span class="text-gray-700 font-medium">Valorisation des compétences locales et traditionnelles</span>
+            <ul className="mt-2 space-y-4">
+              <li className="flex items-start gap-3">
+                <svg className="w-6 h-6 text-bana-accent mt-0.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                <span className="text-gray-700 font-medium">Valorisation des compétences locales et traditionnelles</span>
               </li>
-              <li class="flex items-start gap-3">
-                <svg class="w-6 h-6 text-bana-accent mt-0.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
-                <span class="text-gray-700 font-medium">Maîtrise complète de la chaîne : matière, hardware, software</span>
+              <li className="flex items-start gap-3">
+                <svg className="w-6 h-6 text-bana-accent mt-0.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                <span className="text-gray-700 font-medium">Maîtrise complète de la chaîne : matière, hardware, software</span>
               </li>
-              <li class="flex items-start gap-3">
-                <svg class="w-6 h-6 text-bana-accent mt-0.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
-                <span class="text-gray-700 font-medium">Solutions durables et adaptées aux réalités du terrain</span>
+              <li className="flex items-start gap-3">
+                <svg className="w-6 h-6 text-bana-accent mt-0.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                <span className="text-gray-700 font-medium">Solutions durables et adaptées aux réalités du terrain</span>
               </li>
             </ul>
 

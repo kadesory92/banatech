@@ -27,7 +27,7 @@ export default function HeroSlider() {
     if (slides.length > 0) {
       const timer = setInterval(() => {
         setCurrent((prev) => (prev + 1) % slides.length);
-      }, 6000);
+      }, 4000);
       return () => clearInterval(timer);
     }
   }, [slides.length]);
@@ -75,7 +75,7 @@ export default function HeroSlider() {
             initial={{ y: 20, opacity: 0 }}
             animate={{ y: 0, opacity: 1 }}
             transition={{ delay: 0.5 }}
-            className="text-4xl md:text-6xl font-bold leading-tight mb-6"
+            className="text-2xl md:text-4xl font-bold leading-tight mb-6"
           >
             {slides[current].title}
           </motion.h1>

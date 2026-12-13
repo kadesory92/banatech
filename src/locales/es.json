@@ -1,0 +1,105 @@
+{
+    "learn_more": "Saber más",
+    "values": {
+      "eyebrow": "Nuestros compromisos",
+      "title": "¿Por qué elegir BANATECH?",
+      "subtitle": "Un enfoque único que combina el saber hacer africano con la excelencia tecnológica mundial.",
+      "items": [
+        { "icon": "shield", "title": "Soberanía tecnológica", "desc": "Desarrollamos soluciones independientes adaptadas a las realidades africanas." },
+        { "icon": "zap", "title": "Innovación de ruptura", "desc": "De la materia prima al software, dominamos toda la cadena de valor." },
+        { "icon": "users", "title": "Saber hacer local", "desc": "Valoramos la artesanía y las habilidades tradicionales africanas." },
+        { "icon": "heart", "title": "Impacto continental", "desc": "Cada proyecto contribuye a la independencia tecnológica del continente." }
+      ]
+    },
+    "process": {
+      "eyebrow": "Nuestro método",
+      "title": "Un proceso riguroso en 5 etapas",
+      "subtitle": "De la idea a la fabricación, acompañamos cada proyecto con excelencia.",
+      "steps": [
+        { "title": "Escucha y análisis", "desc": "Comprensión profunda de sus necesidades y restricciones." },
+        { "title": "Diseño", "desc": "Diseño de hardware y software a medida." },
+        { "title": "Prototipado", "desc": "Desarrollo rápido de prototipos funcionales." },
+        { "title": "Pruebas y validación", "desc": "Verificación rigurosa en condiciones reales." },
+        { "title": "Despliegue", "desc": "Puesta en producción y soporte continuo." }
+      ]
+    },
+    "featured_projects": {
+      "eyebrow": "Nuestras realizaciones",
+      "title": "Proyectos insignia",
+      "subtitle": "Iniciativas concretas que transforman el panorama tecnológico africano.",
+      "see_all": "Ver todos los proyectos",
+      "items": [
+        { "status": "En construcción", "statusColor": "bg-emerald-100 text-emerald-700", "title": "Intranet Nacional Soberano", "desc": "Una red nacional independiente que replica todas las funcionalidades web." },
+        { "status": "En estudio", "statusColor": "bg-amber-100 text-amber-700", "title": "Microfábrica de Componentes", "desc": "Producción local de PCB y componentes pasivos a partir de materiales reciclados." },
+        { "status": "En estudio", "statusColor": "bg-amber-100 text-amber-700", "title": "Sistema Aeronáutico Local", "desc": "Software embebido y sensores para mantenimiento predictivo de aeronaves." }
+      ]
+    },
+    "impact": {
+      "eyebrow": "Nuestra visión",
+      "title": "Un impacto concreto para África",
+      "text": "Creemos que una verdadera revolución tecnológica en África requiere dominar toda la cadena de valor, desde las materias primas hasta los sistemas complejos.",
+      "stat_label": "Crecimiento anual",
+      "items": [
+        { "title": "Empleos cualificados", "desc": "Creación de cientos de empleos de ingenieros y técnicos." },
+        { "title": "Formación continua", "desc": "Programas de transferencia de competencias para la juventud africana." },
+        { "title": "Autonomía energética", "desc": "Soluciones de baterías y gestión de energía adaptadas al contexto local." },
+        { "title": "Soberanía digital", "desc": "Infraestructuras de comunicación independientes y seguras." }
+      ]
+    },
+    "team": {
+      "eyebrow": "Nuestros talentos",
+      "title": "Un equipo de expertos apasionados",
+      "subtitle": "Ingenieros, investigadores y artesanos unidos por una misma visión: la independencia tecnológica africana.",
+      "members": [
+        { "initials": "AD", "name": "Awa Diallo", "role": "Directora Técnica", "expertise": "Sistemas embebidos e IA", "color": "bg-indigo-600" },
+        { "initials": "KB", "name": "Karim Bâ", "role": "Lead Hardware", "expertise": "Diseño de PCB y CPU", "color": "bg-emerald-600" },
+        { "initials": "FS", "name": "Fatou Sow", "role": "Directora de Telecomunicaciones", "expertise": "Redes e intranet soberano", "color": "bg-amber-500" },
+        { "initials": "MT", "name": "Moussa Traoré", "role": "Responsable de Materiales", "expertise": "Ciencia de materiales", "color": "bg-purple-600" }
+      ]
+    },
+    "partners": {
+      "title": "Confían en nosotros y utilizan nuestras tecnologías",
+      "items": [
+        { "name": "AfriTech", "letter": "A", "color": "bg-indigo-600" },
+        { "name": "SahelNet", "letter": "S", "color": "bg-emerald-600" },
+        { "name": "DakarLab", "letter": "D", "color": "bg-amber-500" },
+        { "name": "AfroSoft", "letter": "A", "color": "bg-purple-600" },
+        { "name": "NexGen", "letter": "N", "color": "bg-rose-600" },
+        { "name": "TechHub", "letter": "T", "color": "bg-cyan-600" }
+      ]
+    },
+    "testimonials": {
+      "eyebrow": "Testimonios",
+      "title": "Lo que dicen de nosotros",
+      "subtitle": "La confianza de nuestros socios y clientes es nuestro mayor orgullo.",
+      "items": [
+        { "quote": "BANATECH transformó nuestro enfoque tecnológico. Su dominio de toda la cadena, del material al software, es excepcional.", "name": "Aïssatou Ndiaye", "role": "CEO, AfriTech Solutions", "initials": "AN", "color": "bg-indigo-600" },
+        { "quote": "El proyecto de intranet soberano es una verdadera revolución. Por fin una alternativa local, rápida y asequible.", "name": "Ibrahim Koné", "role": "CTO, SahelNet", "initials": "IK", "color": "bg-emerald-600" },
+        { "quote": "Un equipo que comprende las realidades africanas y propone soluciones verdaderamente adaptadas a nuestro contexto.", "name": "Mariama Touré", "role": "Ministerio de Digital", "initials": "MT", "color": "bg-amber-500" }
+      ]
+    },
+    "blog": {
+      "eyebrow": "Noticias",
+      "title": "Últimos artículos",
+      "see_all": "Ver todos los artículos"
+    },
+    "faq": {
+      "eyebrow": "Preguntas frecuentes",
+      "title": "Todo lo que necesita saber",
+      "subtitle": "Respuestas a las preguntas más comunes sobre BANATECH y nuestros servicios.",
+      "items": [
+        { "question": "¿Qué diferencia a BANATECH de otras empresas tecnológicas?", "answer": "Nuestro enfoque integrado: dominamos toda la cadena, desde las materias primas hasta los sistemas complejos, apoyándonos en el saber hacer local africano." },
+        { "question": "¿Qué es la Intranet Nacional Soberana?", "answer": "Nuestro proyecto insignia: una red nacional independiente de Internet que replica todas sus funcionalidades, ofreciendo una alternativa local, rápida y asequible." },
+        { "question": "¿Trabajan solo con socios africanos?", "answer": "África es nuestra prioridad, pero colaboramos con socios internacionales que comparten nuestra visión de independencia tecnológica." },
+        { "question": "¿Ofrecen formación?", "answer": "Sí, tenemos programas de transferencia de competencias para formar a la próxima generación de ingenieros y técnicos africanos." },
+        { "question": "¿Cómo puedo colaborar con BANATECH?", "answer": "Contáctenos a través de nuestro formulario o por email. Estudiamos cuidadosamente cada propuesta de colaboración." }
+      ]
+    },
+    "newsletter": {
+      "title": "Manténgase informado de nuestros avances",
+      "text": "Reciba mensualmente noticias, nuevos proyectos y reflexiones sobre la independencia tecnológica africana.",
+      "placeholder": "su@email.com",
+      "button": "Suscribirse",
+      "success": "¡Gracias! Su suscripción ha sido registrada."
+    }
+}

@@ -1,0 +1,105 @@
+{
+    "learn_more": "了解更多",
+    "values": {
+    "eyebrow": "我们的承诺",
+    "title": "为什么选择 BANATECH？",
+    "subtitle": "将非洲专业技术与全球技术卓越相结合的独特方法。",
+    "items": [
+        { "icon": "shield", "title": "技术主权", "desc": "我们开发适应非洲现实的独立解决方案。" },
+        { "icon": "zap", "title": "突破性创新", "desc": "从原材料到软件，我们掌握整个价值链。" },
+        { "icon": "users", "title": "本地专业技术", "desc": "我们重视非洲的工艺和传统技能。" },
+        { "icon": "heart", "title": "大陆影响", "desc": "每个项目都为大陆的技术独立做出贡献。" }
+    ]
+    },
+    "process": {
+    "eyebrow": "我们的方法",
+    "title": "严格的5步流程",
+    "subtitle": "从创意到制造，我们以卓越的标准支持每个项目。",
+    "steps": [
+        { "title": "倾听与分析", "desc": "深入了解您的需求和约束。" },
+        { "title": "设计", "desc": "定制硬件和软件设计。" },
+        { "title": "原型制作", "desc": "快速开发功能原型。" },
+        { "title": "测试与验证", "desc": "在真实条件下进行严格验证。" },
+        { "title": "部署", "desc": "生产启动和持续支持。" }
+    ]
+    },
+    "featured_projects": {
+    "eyebrow": "我们的成就",
+    "title": "旗舰项目",
+    "subtitle": "改变非洲技术格局的具体举措。",
+    "see_all": "查看所有项目",
+    "items": [
+        { "status": "进行中", "statusColor": "bg-emerald-100 text-emerald-700", "title": "主权国家内联网", "desc": "复制所有网络功能的独立国家网络。" },
+        { "status": "研究中", "statusColor": "bg-amber-100 text-amber-700", "title": "元件微型工厂", "desc": "利用回收材料本地生产PCB和无源元件。" },
+        { "status": "研究中", "statusColor": "bg-amber-100 text-amber-700", "title": "本地航空系统", "desc": "用于飞机预测性维护的嵌入式软件和传感器。" }
+    ]
+    },
+    "impact": {
+    "eyebrow": "我们的愿景",
+    "title": "为非洲带来切实影响",
+    "text": "我们相信，非洲真正的技术革命需要掌握从原材料到复杂系统的整个价值链。",
+    "stat_label": "年度增长",
+    "items": [
+        { "title": "技术岗位", "desc": "创造数百个工程师和技术员岗位。" },
+        { "title": "持续培训", "desc": "为非洲青年提供技能转移项目。" },
+        { "title": "能源自主", "desc": "适应本地环境的电池和能源管理解决方案。" },
+        { "title": "数字主权", "desc": "独立安全的通信基础设施。" }
+    ]
+    },
+    "team": {
+    "eyebrow": "我们的人才",
+    "title": "一支充满激情的专家团队",
+    "subtitle": "工程师、研究人员和工匠团结在一个愿景下：非洲技术独立。",
+    "members": [
+        { "initials": "AD", "name": "Awa Diallo", "role": "首席技术官", "expertise": "嵌入式系统与人工智能", "color": "bg-indigo-600" },
+        { "initials": "KB", "name": "Karim Bâ", "role": "硬件主管", "expertise": "PCB和CPU设计", "color": "bg-emerald-600" },
+        { "initials": "FS", "name": "Fatou Sow", "role": "电信总监", "expertise": "网络与主权内联网", "color": "bg-amber-500" },
+        { "initials": "MT", "name": "Moussa Traoré", "role": "材料经理", "expertise": "材料科学", "color": "bg-purple-600" }
+    ]
+    },
+    "partners": {
+    "title": "他们信任我们并使用我们的技术",
+    "items": [
+        { "name": "AfriTech", "letter": "A", "color": "bg-indigo-600" },
+        { "name": "SahelNet", "letter": "S", "color": "bg-emerald-600" },
+        { "name": "DakarLab", "letter": "D", "color": "bg-amber-500" },
+        { "name": "AfroSoft", "letter": "A", "color": "bg-purple-600" },
+        { "name": "NexGen", "letter": "N", "color": "bg-rose-600" },
+        { "name": "TechHub", "letter": "T", "color": "bg-cyan-600" }
+    ]
+    },
+    "testimonials": {
+    "eyebrow": "客户评价",
+    "title": "他们的评价",
+    "subtitle": "合作伙伴和客户的信任是我们最大的骄傲。",
+    "items": [
+        { "quote": "BANATECH改变了我们的技术方法。他们从材料到软件的完整链条掌握能力非常出色。", "name": "Aïssatou Ndiaye", "role": "CEO, AfriTech Solutions", "initials": "AN", "color": "bg-indigo-600" },
+        { "quote": "主权内联网项目是一场真正的革命。终于有了本地、快速且负担得起的替代方案。", "name": "Ibrahim Koné", "role": "CTO, SahelNet", "initials": "IK", "color": "bg-emerald-600" },
+        { "quote": "一支了解非洲现实并提出真正适应我们环境的解决方案的团队。", "name": "Mariama Touré", "role": "数字部", "initials": "MT", "color": "bg-amber-500" }
+    ]
+    },
+    "blog": {
+    "eyebrow": "新闻",
+    "title": "最新文章",
+    "see_all": "查看所有文章"
+    },
+    "faq": {
+    "eyebrow": "常见问题",
+    "title": "您需要了解的一切",
+    "subtitle": "关于BANATECH和我们服务的最常见问题解答。",
+    "items": [
+        { "question": "BANATECH与其他科技公司有何不同？", "answer": "我们的综合方法：我们掌握从原材料到复杂系统的整个链条，依靠非洲本地专业技术。" },
+        { "question": "什么是主权国家内联网？", "answer": "我们的旗舰项目：一个独立于互联网的国家网络，复制其所有功能，提供本地、快速且负担得起的替代方案。" },
+        { "question": "您只与非洲合作伙伴合作吗？", "answer": "非洲是我们的优先事项，但我们与分享技术独立愿景的国际合作伙伴合作。" },
+        { "question": "您提供培训吗？", "answer": "是的，我们有技能转移项目，培养下一代非洲工程师和技术员。" },
+        { "question": "我如何与BANATECH合作？", "answer": "通过我们的表格或电子邮件联系我们。我们仔细审查每个合作提案。" }
+    ]
+    },
+    "newsletter": {
+    "title": "了解我们的进展",
+    "text": "每月接收新闻、新项目和关于非洲技术独立的思考。",
+    "placeholder": "您的邮箱",
+    "button": "订阅",
+    "success": "谢谢！您的订阅已注册。"
+    }
+}

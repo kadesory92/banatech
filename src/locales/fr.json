@@ -1,0 +1,458 @@
+{
+    "common": {
+      "close": "Fermer"
+    },
+    "nav": {
+      "home": "Accueil",
+      "domains": "Nos Domaines",
+      "electronics": "Électronique",
+      "it": "Informatique",
+      "telecom": "Télécoms & Aéronautique",
+      "projects": "Projets",
+      "under_study": "À l'étude",
+      "in_progress": "En chantier",
+      "client_projects": "Projets clients",
+      "about": "À propos",
+      "blog": "Blog",
+      "contact": "Contact"
+    },
+    "hero": {
+      "brand": "BANATECH",
+      "cta": "Découvrir nos solutions",
+      "contact_btn": "Nous contacter",
+      "slides": [
+        { "title": "De la technique de base aux systèmes avancés", "subtitle": "Conception de composants électroniques et systèmes embarqués de nouvelle génération." },
+        { "title": "Un Intranet national souverain", "subtitle": "Répliquer les fonctionnalités du web pour une indépendance numérique africaine." },
+        { "title": "L'ingénierie africaine, de la matière au logiciel", "subtitle": "Transformer le savoir-faire local et artisanal en révolution technologique." }
+      ]
+    },
+    "manifesto": {
+      "title": "Notre Mission",
+      "text": "Amorcer une révolution technologique en Afrique fondée sur le savoir-faire local et artisanal. Nous partons des notions techniques traditionnelles pour aller vers la conception, le développement et la fabrication de nos propres technologies et systèmes."
+    },
+    "home": {
+      "learn_more": "En savoir plus",
+      "pillars_title": "Nos Piliers d'Excellence",
+      "pillars_subtitle": "Une approche systémique allant des matériaux bruts aux logiciels complexes.",
+      "stats": {
+        "components": "Composants conçus",
+        "intranet": "Intranet National en dev",
+        "local": "Savoir-faire local",
+        "languages": "Langues supportées"
+      },
+      "values": {
+        "eyebrow": "Nos engagements",
+        "title": "Pourquoi choisir BANATECH ?",
+        "subtitle": "Une approche unique qui allie savoir-faire africain et excellence technologique mondiale.",
+        "items": [
+          { "icon": "shield", "title": "Souveraineté technologique", "desc": "Nous développons des solutions indépendantes, adaptées aux réalités africaines." },
+          { "icon": "zap", "title": "Innovation de rupture", "desc": "De la matière première au logiciel, nous maîtrisons toute la chaîne de valeur." },
+          { "icon": "users", "title": "Savoir-faire local", "desc": "Nous valorisons l'artisanat et les compétences traditionnelles africaines." },
+          { "icon": "heart", "title": "Impact continental", "desc": "Chaque projet contribue à l'indépendance technologique du continent." }
+        ]
+      },
+      "process": {
+        "eyebrow": "Notre méthode",
+        "title": "Un processus rigoureux en 5 étapes",
+        "subtitle": "De l'idée à la fabrication, nous accompagnons chaque projet avec exigence.",
+        "steps": [
+          { "title": "Écoute & Analyse", "desc": "Compréhension approfondie de vos besoins et contraintes." },
+          { "title": "Conception", "desc": "Design matériel et logiciel sur-mesure." },
+          { "title": "Prototypage", "desc": "Développement rapide de prototypes fonctionnels." },
+          { "title": "Tests & Validation", "desc": "Vérifications rigoureuses en conditions réelles." },
+          { "title": "Déploiement", "desc": "Mise en production et support continu." }
+        ]
+      },
+      "featured_projects": {
+        "eyebrow": "Nos réalisations",
+        "title": "Projets phares",
+        "subtitle": "Des initiatives concrètes qui transforment le paysage technologique africain.",
+        "see_all": "Voir tous les projets",
+        "items": [
+          { "status": "En chantier", "statusColor": "bg-emerald-100 text-emerald-700", "title": "Intranet National Souverain", "desc": "Un réseau national indépendant répliquant toutes les fonctionnalités du web." },
+          { "status": "À l'étude", "statusColor": "bg-amber-100 text-amber-700", "title": "Micro-usine de Composants", "desc": "Production locale de PCB et composants passifs à partir de matériaux recyclés." },
+          { "status": "À l'étude", "statusColor": "bg-amber-100 text-amber-700", "title": "Système Aéronautique Local", "desc": "Logiciels embarqués et capteurs pour la maintenance prédictive d'aéronefs." }
+        ]
+      },
+      "impact": {
+        "eyebrow": "Notre vision",
+        "title": "Un impact concret pour l'Afrique",
+        "text": "Nous croyons qu'une véritable révolution technologique en Afrique passe par la maîtrise complète de la chaîne de valeur.",
+        "stat_label": "Croissance annuelle",
+        "items": [
+          { "title": "Emplois qualifiés", "desc": "Création de centaines d'emplois d'ingénieurs et techniciens." },
+          { "title": "Formation continue", "desc": "Programmes de transfert de compétences vers la jeunesse africaine." },
+          { "title": "Autonomie énergétique", "desc": "Solutions de batteries et gestion d'énergie adaptées au contexte local." },
+          { "title": "Souveraineté numérique", "desc": "Infrastructures de communication indépendantes et sécurisées." }
+        ]
+      },
+      "team": {
+        "eyebrow": "Nos talents",
+        "title": "Une équipe d'experts passionnés",
+        "subtitle": "Des ingénieurs, chercheurs et artisans unis par une même vision.",
+        "members": [
+          { "initials": "AD", "name": "Awa Diallo", "role": "Directrice Technique", "expertise": "Systèmes embarqués & IA", "color": "bg-indigo-600" },
+          { "initials": "KB", "name": "Karim Bâ", "role": "Lead Hardware", "expertise": "Conception PCB & CPU", "color": "bg-emerald-600" },
+          { "initials": "FS", "name": "Fatou Sow", "role": "Directrice Télécoms", "expertise": "Réseaux & intranet souverain", "color": "bg-amber-500" },
+          { "initials": "MT", "name": "Moussa Traoré", "role": "Responsable Matériaux", "expertise": "Science des matériaux", "color": "bg-purple-600" }
+        ]
+      },
+      "partners": {
+        "title": "Ils nous font confiance et utilisent nos technologies",
+        "items": [
+          { "name": "AfriTech", "letter": "A", "color": "bg-indigo-600" },
+          { "name": "SahelNet", "letter": "S", "color": "bg-emerald-600" },
+          { "name": "DakarLab", "letter": "D", "color": "bg-amber-500" },
+          { "name": "AfroSoft", "letter": "A", "color": "bg-purple-600" },
+          { "name": "NexGen", "letter": "N", "color": "bg-rose-600" },
+          { "name": "TechHub", "letter": "T", "color": "bg-cyan-600" }
+        ]
+      },
+      "testimonials": {
+        "eyebrow": "Témoignages",
+        "title": "Ce qu'ils disent de nous",
+        "subtitle": "La confiance de nos partenaires et clients est notre plus grande fierté.",
+        "items": [
+          { "quote": "BANATECH a transformé notre approche technologique. Leur maîtrise de la chaîne complète est exceptionnelle.", "name": "Aïssatou Ndiaye", "role": "DG, AfriTech Solutions", "initials": "AN", "color": "bg-indigo-600" },
+          { "quote": "Le projet d'intranet souverain est une véritable révolution. Enfin une alternative locale, rapide et abordable.", "name": "Ibrahim Koné", "role": "CTO, SahelNet", "initials": "IK", "color": "bg-emerald-600" },
+          { "quote": "Une équipe qui comprend les réalités africaines et propose des solutions véritablement adaptées.", "name": "Mariama Touré", "role": "Ministère du Numérique", "initials": "MT", "color": "bg-amber-500" }
+        ]
+      },
+      "blog": {
+        "eyebrow": "Actualités",
+        "title": "Derniers articles",
+        "see_all": "Voir tous les articles"
+      },
+      "faq": {
+        "eyebrow": "Questions fréquentes",
+        "title": "Tout ce que vous devez savoir",
+        "subtitle": "Les réponses aux questions les plus courantes sur BANATECH.",
+        "items": [
+          { "question": "Qu'est-ce qui différencie BANATECH ?", "answer": "Notre approche intégrée : nous maîtrisons toute la chaîne, des matériaux bruts aux systèmes complexes." },
+          { "question": "Qu'est-ce que l'Intranet National Souverain ?", "answer": "Un réseau national indépendant d'Internet qui réplique toutes ses fonctionnalités." },
+          { "question": "Travaillez-vous uniquement avec des partenaires africains ?", "answer": "Notre priorité est l'Afrique, mais nous collaborons avec des partenaires internationaux partageant notre vision." },
+          { "question": "Proposez-vous des formations ?", "answer": "Oui, nous avons des programmes de transfert de compétences pour la jeunesse africaine." },
+          { "question": "Comment puis-je collaborer avec BANATECH ?", "answer": "Contactez-nous via notre formulaire ou par email. Nous étudions chaque proposition." }
+        ]
+      },
+      "newsletter": {
+        "title": "Restez informé de nos avancées",
+        "text": "Recevez chaque mois nos actualités et réflexions sur l'indépendance technologique africaine.",
+        "placeholder": "votre@email.com",
+        "button": "S'abonner",
+        "success": "Merci ! Votre inscription a bien été prise en compte."
+      },
+      "cta": {
+        "title": "Prêt à bâtir l'avenir technologique ?",
+        "text": "Rejoignez la révolution. De la technique de base aux systèmes avancés, nous construisons ensemble.",
+        "button": "Nous écrire"
+      }
+    },
+    "domains": {
+      "eyebrow": "Nos expertises",
+      "title": "Nos Domaines d'Expertise",
+      "subtitle": "De la matière première au système complexe, nous maîtrisons toute la chaîne de valeur technologique.",
+      "section_label": "Domaine",
+      "use_cases_title": "Cas d'usage",
+      "electronics": {
+        "title": "Électronique & Matériels",
+        "desc": "Nous ne nous contentons pas d'assembler. Nous concevons et fabriquons.",
+        "items": [
+          "Batteries et systèmes de gestion d'énergie (BMS)",
+          "Transistors et résistances de précision",
+          "Conception de PCB et Circuits Intégrés (CI)",
+          "Architectures CPU et systèmes embarqués"
+        ],
+        "technologies": ["BMS", "PCB multicouches", "CI custom", "CPU RISC-V"],
+        "use_cases": ["Industrie manufacturière", "Énergie solaire", "Médical embarqué", "Automobile"]
+      },
+      "it": {
+        "title": "Informatique & Logiciels",
+        "desc": "Des logiciels robustes, sécurisés et adaptés aux réalités locales.",
+        "items": [
+          "Systèmes d'exploitation et logiciels métiers",
+          "Plateformes de gestion complexes",
+          "Cybersécurité et souveraineté des données",
+          "Intelligence Artificielle appliquée aux ressources locales"
+        ],
+        "technologies": ["Linux souverain", "IA locale", "Cybersécurité", "Cloud privé"],
+        "use_cases": ["Gouvernement numérique", "Santé connectée", "Éducation", "Finance"]
+      },
+      "telecom": {
+        "title": "Télécommunications & Aéronautique",
+        "desc": "Désenclaver l'Afrique par des infrastructures de communication souveraines.",
+        "items": [
+          "Réseaux informatiques et télécoms locaux",
+          "Projet phare : Intranet National Indépendant",
+          "Systèmes de communication aéronautiques",
+          "Technologies satellitaires et radiofréquences"
+        ],
+        "technologies": ["5G locale", "Satellites", "Fibre optique", "Radio logicielle"],
+        "use_cases": ["Intranet national", "Zones rurales", "Aéronautique", "Défense"]
+      },
+      "evolution": {
+        "eyebrow": "Notre approche",
+        "title": "De la technique de base aux systèmes avancés",
+        "subtitle": "Une progression méthodique qui part des fondamentaux pour atteindre l'excellence technologique.",
+        "steps": [
+          { "phase": "Étape 1", "title": "Maîtrise des bases", "desc": "Composants élémentaires : résistances, transistors, circuits simples." },
+          { "phase": "Étape 2", "title": "Systèmes intermédiaires", "desc": "PCB, microcontrôleurs, premiers systèmes embarqués." },
+          { "phase": "Étape 3", "title": "Ingénierie avancée", "desc": "CPU, architectures complexes, systèmes critiques." },
+          { "phase": "Étape 4", "title": "Innovation de rupture", "desc": "Technologies souveraines et solutions inédites pour l'Afrique." }
+        ]
+      },
+      "integrated": {
+        "eyebrow": "Notre force",
+        "title": "Une approche intégrée unique",
+        "subtitle": "La maîtrise complète de la chaîne de valeur technologique.",
+        "items": [
+          { "title": "Matériaux & Composants", "desc": "Science des matériaux, conception de composants passifs et actifs." },
+          { "title": "Hardware & Embarqué", "desc": "Conception PCB, CPU, systèmes embarqués temps réel." },
+          { "title": "Software & Réseaux", "desc": "Logiciels, plateformes, intranet souverain et télécommunications." }
+        ]
+      },
+      "cta": {
+        "title": "Discutons de votre projet",
+        "text": "Nos experts sont prêts à étudier vos besoins et à vous proposer une solution sur-mesure.",
+        "button": "Nous contacter"
+      }
+    },
+    "projects": {
+      "eyebrow": "Nos réalisations",
+      "title": "Nos Projets",
+      "subtitle": "Des initiatives concrètes pour bâtir l'indépendance technologique.",
+      "stats": {
+        "total": "Projets totaux",
+        "in_progress": "En chantier",
+        "under_study": "À l'étude",
+        "client_projects": "Projets clients",
+        "countries": "Pays ciblés"
+      },
+      "filters": {
+        "all": "Tous les projets",
+        "in_progress": "En chantier",
+        "under_study": "À l'étude",
+        "client_projects": "Projets clients"
+      },
+      "default_team": "Équipe BANATECH",
+      "learn_more": "En savoir plus",
+      "roadmap": {
+        "eyebrow": "Notre vision",
+        "title": "Feuille de route 2024-2030",
+        "subtitle": "Une trajectoire claire vers l'indépendance technologique africaine.",
+        "steps": [
+          { "year": "2024", "desc": "Lancement de BANATECH et premiers prototypes." },
+          { "year": "2025", "desc": "Industrialisation des composants électroniques." },
+          { "year": "2026-2027", "desc": "Déploiement pilote de l'Intranet National." },
+          { "year": "2028-2030", "desc": "Expansion continentale et technologies souveraines." }
+        ]
+      },
+      "cta": {
+        "title": "Devenez partenaire de nos projets",
+        "text": "Rejoignez l'aventure BANATECH et contribuez à la révolution technologique africaine.",
+        "button": "Rejoindre l'aventure"
+      },
+      "items": [
+        {
+          "status": "En chantier",
+          "statusKey": "in_progress",
+          "title": "Intranet National Souverain",
+          "desc": "Conception et développement d'un réseau intranet à l'échelle nationale, indépendant d'Internet. Il réplique toutes les fonctionnalités du web pour offrir une alternative locale, rapide et abordable.",
+          "year": "2025-2027",
+          "location": "National",
+          "technologies": ["TCP/IP souverain", "DNS local", "Fibre optique", "Data centers"],
+          "team": "15 ingénieurs"
+        },
+        {
+          "status": "À l'étude",
+          "statusKey": "under_study",
+          "title": "Micro-usine de Composants Électroniques",
+          "desc": "Étude de faisabilité pour la création d'une unité de production locale de PCB et de composants passifs à partir de matériaux recyclés.",
+          "year": "2026",
+          "location": "Dakar",
+          "technologies": ["PCB", "Composants passifs", "Recyclage", "Automatisation"],
+          "team": "8 ingénieurs"
+        },
+        {
+          "status": "À l'étude",
+          "statusKey": "under_study",
+          "title": "Système de Gestion Aéronautique Local",
+          "desc": "Développement d'un logiciel embarqué et de capteurs pour la maintenance prédictive des aéronefs opérant dans des zones à infrastructures limitées.",
+          "year": "2026-2028",
+          "location": "Afrique de l'Ouest",
+          "technologies": ["Embarqué", "Capteurs IoT", "IA prédictive", "Temps réel"],
+          "team": "10 ingénieurs"
+        },
+        {
+          "status": "En chantier",
+          "statusKey": "in_progress",
+          "title": "Batterie Solaire Africaine",
+          "desc": "Conception d'un système de batterie adapté aux conditions climatiques africaines, avec BMS intelligent et matériaux locaux.",
+          "year": "2025-2026",
+          "location": "Sahel",
+          "technologies": ["LiFePO4", "BMS", "Solaire", "Thermique"],
+          "team": "6 ingénieurs"
+        },
+        {
+          "status": "Livré / Client",
+          "statusKey": "client_project",
+          "title": "Plateforme de Gestion Énergétique Industrielle",
+          "desc": "Déploiement d'un système complet de gestion d'énergie solaire pour un partenaire industriel, incluant BMS sur-mesure et tableau de bord en temps réel.",
+          "year": "2024",
+          "location": "Dakar, Sénégal",
+          "technologies": ["IoT", "BMS custom", "Dashboard React", "Cloud privé"],
+          "team": "Équipe BANATECH & Client"
+        },
+        {
+          "status": "Livré / Client",
+          "statusKey": "client_project",
+          "title": "Système de Communication Sécurisé",
+          "desc": "Mise en place d'un réseau de communication crypté et indépendant pour une institution gouvernementale.",
+          "year": "2023-2024",
+          "location": "Afrique de l'Ouest",
+          "technologies": ["Radio logicielle", "Chiffrement AES-256", "Réseau maillé"],
+          "team": "Équipe BANATECH"
+        }
+      ]
+    },
+    "about": {
+      "eyebrow": "Qui sommes-nous",
+      "title": "Notre Manifeste",
+      "quote": "BANATECH conçoit et fabrique des technologies et systèmes avancés en Afrique, en partant des savoir-faire locaux et artisanaux pour aller vers l'ingénierie système, le matériel, le logiciel et les matériaux.",
+      "story": {
+        "eyebrow": "Notre histoire",
+        "title": "Née d'une conviction africaine",
+        "p1": "BANATECH est née de la conviction que l'Afrique peut et doit maîtriser sa propre destinée technologique. Face à la dépendance numérique et aux coûts exorbitants de connectivité, nous avons décidé d'agir.",
+        "p2": "Notre approche est unique : partir des savoir-faire locaux et artisanaux pour construire, étape par étape, une filière technologique complète allant des matériaux bruts aux systèmes complexes.",
+        "p3": "Aujourd'hui, nous sommes une équipe d'ingénieurs, de chercheurs et d'artisans passionnés, unis par une même vision : faire de l'Afrique un acteur majeur de la révolution technologique mondiale.",
+        "founded": "Année de fondation"
+      },
+      "mvv": {
+        "mission": {
+          "title": "Notre Mission",
+          "desc": "Amorcer une révolution technologique en Afrique fondée sur le savoir-faire local. Concevoir, développer et fabriquer nos propres technologies et systèmes."
+        },
+        "vision": {
+          "title": "Notre Vision",
+          "desc": "Un continent africain technologiquement indépendant, maître de sa chaîne de valeur, des matériaux aux logiciels, exportant son savoir-faire dans le monde."
+        },
+        "values": {
+          "title": "Nos Valeurs",
+          "desc": "Excellence technique, ancrage local, innovation de rupture, impact continental et transmission des savoirs guident chacune de nos actions."
+        }
+      },
+      "stats": {
+        "items": [
+          { "n": "50+", "l": "Ingénieurs" },
+          { "n": "4", "l": "Projets majeurs" },
+          { "n": "12", "l": "Pays ciblés" },
+          { "n": "6", "l": "Domaines d'expertise" }
+        ]
+      },
+      "values": {
+        "eyebrow": "Ce qui nous anime",
+        "title": "Nos valeurs fondamentales",
+        "subtitle": "Les principes qui guident chacune de nos décisions et de nos actions.",
+        "items": [
+          { "icon": "shield", "title": "Souveraineté", "desc": "Nous construisons des technologies indépendantes et maîtrisées." },
+          { "icon": "zap", "title": "Innovation", "desc": "Nous repoussons les limites du possible avec audace." },
+          { "icon": "users", "title": "Communauté", "desc": "Nous valorisons le savoir-faire local et le travail d'équipe." },
+          { "icon": "globe", "title": "Impact continental", "desc": "Chaque projet contribue à l'indépendance technologique de l'Afrique." },
+          { "icon": "lightbulb", "title": "Excellence", "desc": "Nous visons les plus hauts standards techniques mondiaux." },
+          { "icon": "award", "title": "Transmission", "desc": "Nous formons la prochaine génération d'ingénieurs africains." }
+        ]
+      },
+      "team": {
+        "eyebrow": "Leadership",
+        "title": "Notre équipe dirigeante",
+        "subtitle": "Des leaders passionnés qui portent la vision de BANATECH.",
+        "members": [
+          { "initials": "AD", "name": "Awa Diallo", "role": "Directrice Générale", "bio": "15 ans d'expérience en ingénierie système. Visionnaire technologique.", "color": "bg-indigo-600" },
+          { "initials": "KB", "name": "Karim Bâ", "role": "Directeur Technique", "bio": "Expert en conception hardware et systèmes embarqués.", "color": "bg-emerald-600" },
+          { "initials": "FS", "name": "Fatou Sow", "role": "Directrice Télécoms", "bio": "Spécialiste des réseaux souverains et infrastructures critiques.", "color": "bg-amber-500" },
+          { "initials": "MT", "name": "Moussa Traoré", "role": "Directeur R&D", "bio": "Chercheur en science des matériaux et innovation de rupture.", "color": "bg-purple-600" }
+        ]
+      },
+      "certifications": {
+        "eyebrow": "Qualité & Conformité",
+        "title": "Nos certifications",
+        "items": [
+          { "name": "ISO 9001", "year": "2025" },
+          { "name": "ISO 27001", "year": "2025" },
+          { "name": "CMMI Level 3", "year": "2026" },
+          { "name": "CE Marking", "year": "2025" }
+        ]
+      },
+      "timeline": {
+        "eyebrow": "Notre parcours",
+        "title": "Les étapes clés",
+        "items": [
+          { "year": "2024", "title": "Création de BANATECH", "desc": "Lancement officiel de l'entreprise à Dakar." },
+          { "year": "2024", "title": "Premiers prototypes", "desc": "Développement des premiers composants électroniques." },
+          { "year": "2025", "title": "Lancement Intranet", "desc": "Démarrage du projet d'Intranet National Souverain." },
+          { "year": "2026", "title": "Expansion régionale", "desc": "Ouverture de bureaux dans 3 pays d'Afrique de l'Ouest." }
+        ]
+      },
+      "cta": {
+        "title": "Rejoignez l'aventure BANATECH",
+        "text": "Que vous soyez partenaire, client ou futur collaborateur, construisons ensemble l'avenir technologique de l'Afrique.",
+        "button": "Nous contacter"
+      }
+    },
+    "blog": {
+      "title": "Actualités & Réflexions",
+      "read_more": "Lire l'article complet sur nos avancées et nos réflexions concernant l'indépendance technologique.",
+      "articles": [
+        { "title": "Vers un Intranet Souverain en Afrique", "category": "Télécoms", "date": "10 Déc 2026" },
+        { "title": "Fabrication locale de PCB : les défis", "category": "Électronique", "date": "05 Déc 2026" },
+        { "title": "Systèmes embarqués et artisanat", "category": "Innovation", "date": "28 Nov 2026" }
+      ]
+    },
+    "contact": {
+        "eyebrow": "Parlons de votre projet",
+        "hero_title": "Contactez-nous",
+        "hero_subtitle": "Notre équipe est à votre écoute pour étudier vos besoins et vous proposer les meilleures solutions depuis la Guinée.",
+        "quick_message": "Message rapide",
+        "title": "Discutons ensemble",
+        "subtitle": "Nos experts sont disponibles pour répondre à toutes vos questions et étudier votre projet.",
+        "follow_us": "Suivez-nous",
+        "info": {
+          "email": { "title": "Email", "value": "contact@banatech.gn" },
+          "phone": { "title": "Téléphone", "value": "+224 620 XX XX XX" },
+          "address": { "title": "Adresse", "value": "Conakry, Guinée - Siège social" },
+          "hours": { "title": "Horaires", "value": "Lun-Ven : 8h-17h" }
+        },
+        "form": {
+          "title": "Envoyez-nous un message",
+          "name": "Nom complet",
+          "company": "Entreprise",
+          "email": "Email",
+          "subject": "Sujet",
+          "subjects": ["Partenariat", "Demande de devis", "Recrutement", "Autre"],
+          "message": "Message",
+          "submit": "Envoyer le message",
+          "success": "Message envoyé avec succès ! Nous vous répondrons sous 24h."
+        },
+        "modal": {
+          "title": "Message rapide",
+          "subtitle": "Remplissez ce formulaire, nous vous répondrons dans les plus brefs délais."
+        },
+        "faq": {
+          "eyebrow": "Questions",
+          "title": "Questions fréquentes",
+          "items": [
+            { "question": "Quel est le délai de réponse ?", "answer": "Nous nous engageons à répondre à toutes les demandes sous 24 heures ouvrées." },
+            { "question": "Proposez-vous des consultations gratuites ?", "answer": "Oui, nous offrons une première consultation gratuite de 30 minutes pour comprendre vos besoins." },
+            { "question": "Travaillez-vous en dehors de la Guinée ?", "answer": "Notre siège est à Conakry, mais nous déployons nos solutions et collaborons avec des partenaires dans toute l'Afrique de l'Ouest." },
+            { "question": "Comment devenir partenaire ?", "answer": "Contactez-nous via le formulaire en précisant 'Partenariat' dans le sujet." }
+          ]
+        }
+      },
+    "footer": {
+      "description": "Des savoir-faire locaux aux technologies avancées. Nous construisons l'indépendance technologique africaine.",
+      "domains": "Domaines",
+      "company": "Entreprise",
+      "contact": "Contact",
+      "rights": "Tous droits réservés. Révolution technologique africaine."
+    }
+  }

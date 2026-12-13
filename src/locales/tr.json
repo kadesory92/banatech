@@ -1,0 +1,105 @@
+{
+    "learn_more": "Daha fazla bilgi",
+    "values": {
+      "eyebrow": "Taahhütlerimiz",
+      "title": "Neden BANATECH'i seçmelisiniz?",
+      "subtitle": "Afrika uzmanlığını küresel teknolojik mükemmellikle birleştiren benzersiz bir yaklaşım.",
+      "items": [
+        { "icon": "shield", "title": "Teknolojik egemenlik", "desc": "Afrika gerçeklerine uyarlanmış bağımsız çözümler geliştiriyoruz." },
+        { "icon": "zap", "title": "Çığır açan inovasyon", "desc": "Hammaddeleden yazılıma, tüm değer zincirine hakimız." },
+        { "icon": "users", "title": "Yerel uzmanlık", "desc": "Afrika zanaatını ve geleneksel becerilerini değerli kılıyoruz." },
+        { "icon": "heart", "title": "Kıta etkisi", "desc": "Her proje kıtanın teknolojik bağımsızlığına katkıda bulunur." }
+      ]
+    },
+    "process": {
+      "eyebrow": "Yöntemimiz",
+      "title": "5 aşamalı titiz bir süreç",
+      "subtitle": "Fikirden üretime, her projeyi mükemmellikle destekliyoruz.",
+      "steps": [
+        { "title": "Dinleme ve Analiz", "desc": "İhtiyaçlarınızın ve kısıtlamalarınızın derinlemesine anlaşılması." },
+        { "title": "Tasarım", "desc": "Özel donanım ve yazılım tasarımı." },
+        { "title": "Prototipleme", "desc": "İşlevsel prototiplerin hızlı geliştirilmesi." },
+        { "title": "Test ve Doğrulama", "desc": "Gerçek koşullarda titiz doğrulama." },
+        { "title": "Dağıtım", "desc": "Üretime geçiş ve sürekli destek." }
+      ]
+    },
+    "featured_projects": {
+      "eyebrow": "Başarılarımız",
+      "title": "Amiral gemisi projeler",
+      "subtitle": "Afrika teknolojik manzarasını dönüştüren somut girişimler.",
+      "see_all": "Tüm projeleri gör",
+      "items": [
+        { "status": "Devam Ediyor", "statusColor": "bg-emerald-100 text-emerald-700", "title": "Egemen Ulusal İntranet", "desc": "Tüm web işlevlerini çoğaltan bağımsız bir ulusal ağ." },
+        { "status": "İnceleme Aşamasında", "statusColor": "bg-amber-100 text-amber-700", "title": "Bileşen Mikro Fabrikası", "desc": "Geri dönüştürülmüş malzemelerden yerel PCB ve pasif bileşen üretimi." },
+        { "status": "İnceleme Aşamasında", "statusColor": "bg-amber-100 text-amber-700", "title": "Yerel Havacılık Sistemi", "desc": "Hava araçlarının keşif amaçlı bakımı için gömülü yazılım ve sensörler." }
+      ]
+    },
+    "impact": {
+      "eyebrow": "Vizyonumuz",
+      "title": "Afrika için somut etki",
+      "text": "Afrika'da gerçek bir teknolojik devrimin, hammaddelerden karmaşık sistemlere tüm değer zincirinin ustalaşılmasını gerektirdiğine inanıyoruz.",
+      "stat_label": "Yıllık büyüme",
+      "items": [
+        { "title": "Nitelikli işler", "desc": "Yüzlerce mühendis ve teknisyen işi yaratma." },
+        { "title": "Sürekli eğitim", "desc": "Afrika gençliği için beceri aktarım programları." },
+        { "title": "Enerji otonomisi", "desc": "Yerel bağlama uyarlanmış pil ve enerji yönetimi çözümleri." },
+        { "title": "Dijital egemenlik", "desc": "Bağımsız ve güvenli iletişim altyapıları." }
+      ]
+    },
+    "team": {
+      "eyebrow": "Yeteneklerimiz",
+      "title": "Tutkulu uzmanlardan oluşan bir ekip",
+      "subtitle": "Tek bir vizyon etrafında birleşen mühendisler, araştırmacılar ve zanaatkarlar: Afrika teknolojik bağımsızlığı.",
+      "members": [
+        { "initials": "AD", "name": "Awa Diallo", "role": "Teknik Direktör", "expertise": "Gömülü sistemler ve Yapay Zeka", "color": "bg-indigo-600" },
+        { "initials": "KB", "name": "Karim Bâ", "role": "Donanım Lideri", "expertise": "PCB ve CPU tasarımı", "color": "bg-emerald-600" },
+        { "initials": "FS", "name": "Fatou Sow", "role": "Telekomünikasyon Direktörü", "expertise": "Ağlar ve egemen intranet", "color": "bg-amber-500" },
+        { "initials": "MT", "name": "Moussa Traoré", "role": "Malzeme Müdürü", "expertise": "Malzeme bilimi", "color": "bg-purple-600" }
+      ]
+    },
+    "partners": {
+      "title": "Bize güveniyorlar ve teknolojilerimizi kullanıyorlar",
+      "items": [
+        { "name": "AfriTech", "letter": "A", "color": "bg-indigo-600" },
+        { "name": "SahelNet", "letter": "S", "color": "bg-emerald-600" },
+        { "name": "DakarLab", "letter": "D", "color": "bg-amber-500" },
+        { "name": "AfroSoft", "letter": "A", "color": "bg-purple-600" },
+        { "name": "NexGen", "letter": "N", "color": "bg-rose-600" },
+        { "name": "TechHub", "letter": "T", "color": "bg-cyan-600" }
+      ]
+    },
+    "testimonials": {
+      "eyebrow": "Referanslar",
+      "title": "Hakkımızda ne diyorlar",
+      "subtitle": "Ortaklarımızın ve müşterilerimizin güveni en büyük gururumuzdur.",
+      "items": [
+        { "quote": "BANATECH teknolojik yaklaşımımızı dönüştürdü. Malzemeden yazılıma tüm zincire hakimiyetleri olağanüstü.", "name": "Aïssatou Ndiaye", "role": "CEO, AfriTech Solutions", "initials": "AN", "color": "bg-indigo-600" },
+        { "quote": "Egemen intranet projesi gerçek bir devrim. Sonunda yerel, hızlı ve uygun fiyatlı bir alternatif.", "name": "Ibrahim Koné", "role": "CTO, SahelNet", "initials": "IK", "color": "bg-emerald-600" },
+        { "quote": "Afrika gerçeklerini anlayan ve bağlamımıza gerçekten uyarlanmış çözümler öneren bir ekip.", "name": "Mariama Touré", "role": "Dijital Bakanlığı", "initials": "MT", "color": "bg-amber-500" }
+      ]
+    },
+    "blog": {
+      "eyebrow": "Haberler",
+      "title": "Son makaleler",
+      "see_all": "Tüm makaleleri gör"
+    },
+    "faq": {
+      "eyebrow": "Sıkça sorulan sorular",
+      "title": "Bilmeniz gereken her şey",
+      "subtitle": "BANATECH ve hizmetlerimiz hakkında en sık sorulan soruların yanıtları.",
+      "items": [
+        { "question": "BANATECH'i diğer teknoloji şirketlerinden ayıran nedir?", "answer": "Entegre yaklaşımımız: Afrika yerel uzmanlığına dayanarak hammaddelerden karmaşık sistemlere tüm zincire hakim oluyoruz." },
+        { "question": "Egemen Ulusal İntranet nedir?", "answer": "Amiral gemisi projemiz: İnternet'ten bağımsız, tüm işlevlerini çoğaltan, yerel, hızlı ve uygun fiyatlı bir alternatif sunan ulusal bir ağ." },
+        { "question": "Sadece Afrikalı ortaklarla mı çalışıyorsunuz?", "answer": "Afrika önceliğimizdir, ancak teknolojik bağımsızlık vizyonumuzu paylaşan uluslararası ortaklarla işbirliği yapıyoruz." },
+        { "question": "Eğitim sunuyor musunuz?", "answer": "Evet, Afrika'nın gelecek nesil mühendislerini ve teknisyenlerini yetiştirmek için beceri aktarım programlarımız var." },
+        { "question": "BANATECH ile nasıl işbirliği yapabilirim?", "answer": "Formumuz veya e-posta ile bize ulaşın. Her ortaklık teklifini dikkatle inceliyoruz." }
+      ]
+    },
+    "newsletter": {
+      "title": "İlerlemelerimizden haberdar olun",
+      "text": "Aylık haberler, yeni projeler ve Afrika teknolojik bağımsızlığı üzerine düşünceler alın.",
+      "placeholder": "email@adresiniz.com",
+      "button": "Abone ol",
+      "success": "Teşekkürler! Aboneliğiniz kaydedildi."
+    }
+}

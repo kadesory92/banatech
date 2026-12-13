@@ -12,8 +12,8 @@ export default function HeroSlider() {
   
   // 2. Association des images (assets) avec les textes traduits par index
   const images = [
-    "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=1920",
-    "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&q=80&w=1920",
+    "/images/6X4_9.jpg",
+    "/images/6X4_1.jpg",
     "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&q=80&w=1920"
   ];
 
